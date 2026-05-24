@@ -1,0 +1,12 @@
+{
+  "name": "mi-comercio-api",
+  "version": "1.0.0",
+  "description": "Servidor local que sirve API de productos y archivos estáticos para la demo mejorada de Mi Comercio.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
